@@ -1,2 +1,2 @@
-# NiramayaHealthAI
-AI-powered healthcare platform for secure patient management and medical document 
+# NiramayaHealth
+AI-powered healthcare platform for secure patient management and medical document .
